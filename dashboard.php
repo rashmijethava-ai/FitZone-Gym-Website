@@ -1,0 +1,3 @@
+<?php $adminPage=true;$pageTitle='Admin | FitZone';include '../includes/header.php'; ?>
+<div style="padding:40px"><h1>Dashboard</h1><section class="section"><div class='cards four'><div class='stat-card'><h3>Total Members</h3><p>0</p></div><div class='stat-card'><h3>Memberships</h3><p>0</p></div><div class='stat-card'><h3>Fitness Plans</h3><p>6</p></div><div class='stat-card'><h3>Inquiries</h3><p>0</p></div></div></section><a href="../index.php" class="btn">Back to Website</a></div>
+<?php include '../includes/footer.php'; ?>

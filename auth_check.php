@@ -1,0 +1,1 @@
+<?php // Authentication checking will be added after database integration. ?>

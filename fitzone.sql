@@ -1,0 +1,1 @@
+-- FitZone database tables will be added after frontend completion.
