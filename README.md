@@ -24,6 +24,22 @@ FitZone is a Gym Management Website developed to manage gym activities, membersh
 - Contact and Inquiry Management
 - Admin Dashboard
 
+
+## Website Screenshots
+
+### 1. Homepage
+![FitZone Homepage](homepage.png)
+
+### 2. User Registration
+![Registration Page](registration.png)
+
+### 3. Member Dashboard
+![Member Dashboard](member-dashboard.png)
+
+### 4. Admin Dashboard
+![Admin Dashboard](admin-dashboard.png)
+
+
 ## Project Modules
 1. Home Page
 2. About Us
